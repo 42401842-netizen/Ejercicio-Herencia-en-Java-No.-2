@@ -30,10 +30,17 @@ public class TestProducto {
         
         // Prueba de la subclase ProductoRefrigerado
         ProductoRefrigerado productoRefrigerado = new ProductoRefrigerado(
-        "65949", "Nieve", "13/08/2025", 2, 75.2, "código");
+        "65949", "Yogurt", "13/08/2025", 2, 75.2, "código");
 
         // Imprimiendo los datos del producto Refrigerado
         System.out.println("\nDatos del producto Refrigerado:\n" + productoRefrigerado.toString());
+        
+        // Prueba de la subclase ProductoCongelado
+        ProductoCongelado productoCongelado = new ProductoCongelado(
+        "64101589", "Helado de fresa", "15/07/2025", 7, 180.7, -19.3);
+
+        // Imprimiendo los datos del producto Congelado
+        System.out.println("\nDatos del producto Congelado:\n" + productoCongelado.toString());
     }
     
 }
