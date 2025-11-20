@@ -11,7 +11,7 @@ package testproducto;
  * @author xavis
  */
 public class Producto {
-    //Declaración de campos
+    //Declaración de campos generales de la Superclase
     private String claveproducto; //Clave del producto
     private String nombreproducto; //Nombre del producto
     private String fechacaducidad; //Fecha de caducidad
@@ -102,13 +102,14 @@ public class Producto {
         this.precioventa = precioventa;
     }
     
+    // devuelve representación String del objeto Producto
     @Override
-public String toString() {
-    return String.format("%s: %s %n %s: %s %n %s: %s %n %s: %d %n %s: %.2f ",
-            "Clave del producto", claveproducto,
-            "Nombre del producto", nombreproducto,
-            "Fecha de caducidad", fechacaducidad,
-            "Número de lote", numlote,
-            "Precio de venta", precioventa);
+    public String toString() {
+        return String.format("%s: %s %n %s: %s %n %s: %s %n %s: %d %n %s: %.2f ",
+        "Clave del producto", claveproducto,
+        "Nombre del producto", nombreproducto,
+        "Fecha de caducidad", fechacaducidad,
+        "Número de lote", numlote,
+        "Precio de venta", precioventa);
     }
 }
